@@ -1,0 +1,76 @@
+{
+  "endings": [
+    {
+      "id": "END_S",
+      "name": "S 傳說中的全勤王",
+      "type": "clear",
+      "priority": 3,
+      "condition": "違規次數 0，飽食度與精神值都 ≥50",
+      "illustration": "金色光芒中收書包，班導起立鼓掌",
+      "dialogue": "（金色光芒中收書包，班導起立鼓掌）"
+    },
+    {
+      "id": "END_A",
+      "name": "A 穩穩下課",
+      "type": "clear",
+      "priority": 4,
+      "condition": "違規次數 ≤1，飽食度與精神值都 ≥30",
+      "illustration": "夕陽下伸懶腰",
+      "dialogue": "晚餐吃什麼？"
+    },
+    {
+      "id": "END_B",
+      "name": "B 喪屍放學",
+      "type": "clear",
+      "priority": 5,
+      "condition": "其他通關",
+      "illustration": "拖著腳走出校門",
+      "dialogue": "我是誰？"
+    },
+    {
+      "id": "END_HUNGER",
+      "name": "餓昏在教室",
+      "type": "fail",
+      "priority": 0,
+      "condition": "飽食度 = 0",
+      "illustration": "趴在地上，手伸向別人的便當",
+      "dialogue": "（趴在地上，手伸向別人的便當）"
+    },
+    {
+      "id": "END_SANITY",
+      "name": "靈魂出竅",
+      "type": "fail",
+      "priority": 0,
+      "condition": "精神值 = 0",
+      "illustration": "半透明的靈魂飄出天花板",
+      "dialogue": "（半透明的靈魂飄出天花板）"
+    },
+    {
+      "id": "END_VIOLATION",
+      "name": "學務處喝茶",
+      "type": "fail",
+      "priority": 0,
+      "condition": "違規次數 = 3",
+      "illustration": "坐在學務處，面前一杯茶",
+      "dialogue": "（坐在學務處，面前一杯茶）"
+    },
+    {
+      "id": "END_HIDDEN_EMPTY",
+      "name": "隱藏：兩手空空",
+      "type": "hidden",
+      "priority": 1,
+      "condition": "背包全空出門並通關",
+      "illustration": "空手站在教室",
+      "dialogue": "帶腦就好。（腦好像也沒帶）"
+    },
+    {
+      "id": "END_HIDDEN_CLUTCH",
+      "name": "隱藏：壓線生還",
+      "type": "hidden",
+      "priority": 2,
+      "condition": "通關時精神值 <10",
+      "illustration": "下課鐘響的瞬間倒在桌上",
+      "dialogue": "（下課鐘響的瞬間倒在桌上）"
+    }
+  ]
+}
