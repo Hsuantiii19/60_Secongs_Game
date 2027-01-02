@@ -1,0 +1,314 @@
+{
+  "events": [
+    {
+      "id": "F1",
+      "category": "fixed",
+      "title": "早自習",
+      "text": "聯絡簿往前傳。",
+      "options": [
+        { "label": "交出去", "requiredItems": ["聯絡簿"], "result": "精神值+5" },
+        { "label": "老實說沒帶", "requiredItems": [], "result": "精神值−8" },
+        { "label": "假裝交了", "requiredItems": [], "result": "50% 沒事；50% 違規次數+1" }
+      ]
+    },
+    {
+      "id": "F2",
+      "category": "fixed",
+      "title": "午餐",
+      "text": "打鐘了，全班衝向蒸飯箱。",
+      "options": [
+        { "label": "吃便當", "requiredItems": ["便當"], "result": "飽食度+40" },
+        { "label": "去合作社", "requiredItems": ["零錢包"], "result": "飽食度+25" },
+        { "label": "跟同學分食", "requiredItems": [], "result": "飽食度+10，精神值−5" },
+        { "label": "餓著", "requiredItems": [], "result": "精神值−5" }
+      ]
+    },
+    {
+      "id": "F3",
+      "category": "fixed",
+      "title": "午休",
+      "text": "風紀股長：趴下，不要講話。",
+      "options": [
+        { "label": "乖乖趴睡", "requiredItems": [], "result": "精神值+20" },
+        { "label": "偷滑手機", "requiredItems": ["手機"], "result": "耗電量 1；精神值+25，35% 違規次數+1" },
+        { "label": "補作業", "requiredItems": ["講義", "筆袋"], "result": "精神值−5，之後遇到 E18 直接交，精神值+10" }
+      ]
+    },
+    {
+      "id": "F4",
+      "category": "fixed",
+      "title": "打掃時間",
+      "text": "你分到掃走廊。",
+      "options": [
+        { "label": "認真掃", "requiredItems": [], "result": "飽食度−5，精神值+5" },
+        { "label": "戴口罩掃", "requiredItems": ["口罩"], "result": "精神值+8" },
+        { "label": "躲起來摸魚", "requiredItems": [], "result": "精神值+10，30% 違規次數+1" }
+      ]
+    },
+    {
+      "id": "E01",
+      "category": "period_1",
+      "title": "點名",
+      "text": "教官說今天要查學生證。",
+      "options": [
+        { "label": "出示", "requiredItems": ["學生證"], "result": "精神值+5" },
+        { "label": "大聲喊「有！」", "requiredItems": [], "result": "60% 沒事；40% 違規次數+1" }
+      ]
+    },
+    {
+      "id": "E02",
+      "category": "period_1",
+      "title": "早八催眠曲",
+      "text": "才第一頁投影片，你的眼皮就在下沉。",
+      "options": [
+        { "label": "喝咖啡", "requiredItems": ["提神飲料"], "result": "精神值+25" },
+        { "label": "喝水", "requiredItems": ["水壺"], "result": "精神值+8" },
+        { "label": "趴下睡", "requiredItems": [], "result": "精神值+20，40% 違規次數+1" },
+        { "label": "硬撐", "requiredItems": [], "result": "精神值−12" }
+      ]
+    },
+    {
+      "id": "E03",
+      "category": "period_1",
+      "title": "肚子打雷",
+      "text": "安靜的教室裡，你的肚子叫得超大聲。",
+      "options": [
+        { "label": "偷吃飯糰", "requiredItems": ["早餐飯糰"], "result": "飽食度+30，30% 違規次數+1" },
+        { "label": "偷吃一份餅乾", "requiredItems": ["餅乾"], "result": "飽食度+15，15% 違規次數+1" },
+        { "label": "假裝是隔壁同學", "requiredItems": [], "result": "精神值−10" }
+      ]
+    },
+    {
+      "id": "E04",
+      "category": "period_2_7",
+      "title": "課本抽查",
+      "text": "把課本拿出來，我走一圈。",
+      "options": [
+        { "label": "亮課本", "requiredItems": ["課本"], "result": "精神值+5" },
+        { "label": "拿講義充數", "requiredItems": ["講義"], "result": "50% 沒事；50% 違規次數+1" },
+        { "label": "跟隔壁借", "requiredItems": [], "result": "精神值−12" },
+        { "label": "裝死", "requiredItems": [], "result": "違規次數+1" }
+      ]
+    },
+    {
+      "id": "E05",
+      "category": "period_2_7",
+      "title": "突發小考",
+      "text": "收起桌面，考十分鐘。",
+      "options": [
+        { "label": "拿筆就寫", "requiredItems": ["筆袋"], "result": "精神值−5" },
+        { "label": "考前秒看重點", "requiredItems": ["筆袋", "講義"], "result": "精神值+8" },
+        { "label": "向同學借筆", "requiredItems": [], "result": "精神值−15" },
+        { "label": "偷看隔壁的", "requiredItems": [], "result": "50% 沒事；50% 違規次數+1" }
+      ]
+    },
+    {
+      "id": "E06",
+      "category": "period_2_7",
+      "title": "教官巡堂",
+      "text": "後門的小窗出現一張臉。",
+      "options": [
+        { "label": "手機塞抽屜", "requiredItems": ["手機"], "result": "70% 沒事；30% 違規次數+1" },
+        { "label": "低頭抄筆記", "requiredItems": ["筆袋"], "result": "精神值−5" },
+        { "label": "直視裝乖", "requiredItems": [], "result": "精神值−10" }
+      ]
+    },
+    {
+      "id": "E07",
+      "category": "period_2_7",
+      "title": "冷氣開太強",
+      "text": "你的鼻水快要滴到桌上。",
+      "options": [
+        { "label": "穿外套", "requiredItems": ["外套"], "result": "精神值+8" },
+        { "label": "擤鼻涕", "requiredItems": ["衛生紙"], "result": "精神值−3" },
+        { "label": "硬扛", "requiredItems": [], "result": "飽食度−5，精神值−12" }
+      ]
+    },
+    {
+      "id": "E08",
+      "category": "period_2_7",
+      "title": "同學求救",
+      "text": "同學流鼻血，四處看有沒有人。",
+      "options": [
+        { "label": "遞衛生紙", "requiredItems": ["衛生紙"], "result": "精神值+10，下一次「借」或「偷看」不扣值且必成功" },
+        { "label": "裝沒看到", "requiredItems": [], "result": "精神值−8" }
+      ]
+    },
+    {
+      "id": "E09",
+      "category": "period_2_7",
+      "title": "抽組上台",
+      "text": "第三組，上來報告。那是你。",
+      "options": [
+        { "label": "攤開海報", "requiredItems": ["報告海報"], "result": "精神值+10" },
+        { "label": "偷看手機講稿", "requiredItems": ["手機"], "result": "精神值−5" },
+        { "label": "即興發揮", "requiredItems": [], "result": "精神值−18" }
+      ]
+    },
+    {
+      "id": "E10",
+      "category": "period_2_7",
+      "title": "電量 1%",
+      "text": "手機跳出低電量警告。手機電量設為 0 後結算。",
+      "options": [
+        { "label": "接行動電源", "requiredItems": ["行動電源"], "result": "電量+3" },
+        { "label": "跟人借線", "requiredItems": [], "result": "精神值−5，電量+1" },
+        { "label": "讓它關機", "requiredItems": [], "result": "精神值−10，本局手機失效" }
+      ]
+    },
+    {
+      "id": "E11",
+      "category": "period_2_7",
+      "title": "老師點你",
+      "text": "那位同學，你覺得呢？",
+      "options": [
+        { "label": "翻講義", "requiredItems": ["講義"], "result": "精神值+8" },
+        { "label": "桌下偷查", "requiredItems": ["手機"], "result": "70% 精神值+5；30% 違規次數+1" },
+        { "label": "「我不知道」", "requiredItems": [], "result": "精神值−10" }
+      ]
+    },
+    {
+      "id": "E12",
+      "category": "period_2_7",
+      "title": "隔壁在吃雞排",
+      "text": "香味飄過來了。",
+      "options": [
+        { "label": "吃一份餅乾", "requiredItems": ["餅乾"], "result": "飽食度+15" },
+        { "label": "喝水", "requiredItems": ["水壺"], "result": "飽食度+5" },
+        { "label": "忍住", "requiredItems": [], "result": "精神值−10" }
+      ]
+    },
+    {
+      "id": "E13",
+      "category": "period_2_7",
+      "title": "雨中換教室",
+      "text": "投影機壞了，換到對面大樓。",
+      "options": [
+        { "label": "撐傘", "requiredItems": ["雨傘"], "result": "精神值+5" },
+        { "label": "外套罩頭", "requiredItems": ["外套"], "result": "精神值−5" },
+        { "label": "淋雨衝過去", "requiredItems": [], "result": "飽食度−5，精神值−15" }
+      ]
+    },
+    {
+      "id": "E14",
+      "category": "period_2_7",
+      "title": "午後昏睡",
+      "text": "老師的聲音像白噪音。",
+      "options": [
+        { "label": "聽歌提神", "requiredItems": ["耳機"], "result": "精神值+20，35% 違規次數+1" },
+        { "label": "喝水", "requiredItems": ["水壺"], "result": "精神值+8" },
+        { "label": "硬撐", "requiredItems": [], "result": "精神值−12" }
+      ]
+    },
+    {
+      "id": "E15",
+      "category": "period_2_7",
+      "title": "噴嚏連發",
+      "text": "全班回頭看你。",
+      "options": [
+        { "label": "戴口罩", "requiredItems": ["口罩"], "result": "精神值+3" },
+        { "label": "摀著擤", "requiredItems": ["衛生紙"], "result": "精神值−3" },
+        { "label": "憋住", "requiredItems": [], "result": "精神值−12" }
+      ]
+    },
+    {
+      "id": "E16",
+      "category": "period_2_7",
+      "title": "投影機當機",
+      "text": "老師蹲下去修線路。",
+      "options": [
+        { "label": "滑手機", "requiredItems": ["手機"], "result": "耗電量 1；精神值+12" },
+        { "label": "跟同學聊天", "requiredItems": [], "result": "80% 精神值+8；20% 違規次數+1" },
+        { "label": "發呆", "requiredItems": [], "result": "精神值+3" }
+      ]
+    },
+    {
+      "id": "E17",
+      "category": "period_2_7",
+      "title": "搬器材公差",
+      "text": "找個人幫我搬音箱。",
+      "options": [
+        { "label": "自告奮勇", "requiredItems": [], "result": "飽食度−10，精神值+10" },
+        { "label": "裝肚子痛", "requiredItems": ["衛生紙"], "result": "精神值+3" },
+        { "label": "搖頭", "requiredItems": [], "result": "精神值−8" }
+      ]
+    },
+    {
+      "id": "E18",
+      "category": "period_2_7",
+      "title": "作業現在交",
+      "text": "上週的作業，傳到前面。",
+      "options": [
+        { "label": "抽出作業", "requiredItems": ["講義"], "result": "精神值+10" },
+        { "label": "現場狂寫", "requiredItems": ["筆袋"], "result": "精神值−12" },
+        { "label": "裝忘記", "requiredItems": [], "result": "違規次數+1" }
+      ]
+    },
+    {
+      "id": "E19",
+      "category": "period_2_7",
+      "title": "老師發糖果",
+      "text": "答對的有糖。",
+      "options": [
+        { "label": "翻課本回答", "requiredItems": ["課本"], "result": "飽食度+10，精神值+10" },
+        { "label": "舉手亂猜", "requiredItems": [], "result": "50% 飽食度+10；50% 精神值−8" },
+        { "label": "不理", "requiredItems": [], "result": "無變化" }
+      ]
+    },
+    {
+      "id": "E20",
+      "category": "period_2_7",
+      "title": "口乾舌燥",
+      "text": "喉嚨像砂紙。",
+      "options": [
+        { "label": "喝水", "requiredItems": ["水壺"], "result": "精神值+10" },
+        { "label": "開咖啡", "requiredItems": ["提神飲料"], "result": "精神值+25" },
+        { "label": "忍住", "requiredItems": [], "result": "精神值−10" }
+      ]
+    },
+    {
+      "id": "E21",
+      "category": "period_2_7",
+      "title": "發段考考卷",
+      "text": "念到名字的來拿。",
+      "options": [
+        { "label": "口罩遮表情", "requiredItems": ["口罩"], "result": "精神值−5" },
+        { "label": "聽歌冷靜", "requiredItems": ["耳機"], "result": "精神值−8" },
+        { "label": "直接看分數", "requiredItems": [], "result": "精神值−15" }
+      ]
+    },
+    {
+      "id": "E22",
+      "category": "period_8",
+      "title": "老師拖堂",
+      "text": "再五分鐘就好。已經二十分鐘。",
+      "options": [
+        { "label": "吃一份餅乾", "requiredItems": ["餅乾"], "result": "飽食度+15" },
+        { "label": "偷聽音樂", "requiredItems": ["耳機"], "result": "精神值+10，30% 違規次數+1" },
+        { "label": "默默忍受", "requiredItems": [], "result": "飽食度−10，精神值−10" }
+      ]
+    },
+    {
+      "id": "E23",
+      "category": "period_8",
+      "title": "抄功課",
+      "text": "黑板抄完才能走。",
+      "options": [
+        { "label": "工整抄好", "requiredItems": ["筆袋"], "result": "精神值+10" },
+        { "label": "拍黑板", "requiredItems": ["手機"], "result": "精神值+5，30% 違規次數+1" },
+        { "label": "靠記憶", "requiredItems": [], "result": "精神值−10" }
+      ]
+    },
+    {
+      "id": "E24",
+      "category": "period_8",
+      "title": "模擬考加分題",
+      "text": "寫對總成績加五分。",
+      "options": [
+        { "label": "查課本作答", "requiredItems": ["筆袋", "課本"], "result": "精神值+15" },
+        { "label": "憑印象寫", "requiredItems": ["筆袋"], "result": "精神值+5" },
+        { "label": "交白卷", "requiredItems": [], "result": "精神值−10" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "數學課本",
+      "slots": 2,
+      "primaryLocation": "我的書桌",
+      "backupLocation": "客廳茶几",
+      "uses": -1,
+      "description": "E04、E19、E24"
+    },
+    {
+      "id": 2,
+      "name": "講義資料夾（夾著作業）",
+      "slots": 1,
+      "primaryLocation": "書房電腦桌",
+      "backupLocation": "沙發床",
+      "uses": -1,
+      "description": "午休、E04、E05、E11、E18"
+    },
+    {
+      "id": 3,
+      "name": "筆袋",
+      "slots": 1,
+      "primaryLocation": "我的抽屜",
+      "backupLocation": "餐桌",
+      "uses": -1,
+      "description": "午休、E05、E06、E18、E23、E24"
+    },
+    {
+      "id": 4,
+      "name": "學生證",
+      "slots": 1,
+      "primaryLocation": "我的床頭櫃",
+      "backupLocation": "後陽台洗衣籃",
+      "uses": -1,
+      "description": "E01"
+    },
+    {
+      "id": 5,
+      "name": "手機",
+      "slots": 1,
+      "primaryLocation": "我的床上",
+      "backupLocation": "客廳沙發",
+      "uses": 3,
+      "description": "下課滑手機精神值 +12（耗 1）；午休、E06、E09、E10、E11、E16"
+    },
+    {
+      "id": 6,
+      "name": "耳機",
+      "slots": 1,
+      "primaryLocation": "客廳茶几",
+      "backupLocation": "我的書桌",
+      "uses": -1,
+      "description": "E14、E21、E22"
+    },
+    {
+      "id": 7,
+      "name": "行動電源",
+      "slots": 1,
+      "primaryLocation": "書房抽屜",
+      "backupLocation": "電視櫃",
+      "uses": 1,
+      "description": "下課使用，手機電量 +3；E10"
+    },
+    {
+      "id": 8,
+      "name": "早餐飯糰",
+      "slots": 1,
+      "primaryLocation": "餐桌",
+      "backupLocation": "冰箱",
+      "uses": 1,
+      "description": "飽食度 +30；E03"
+    },
+    {
+      "id": 9,
+      "name": "餅乾",
+      "slots": 1,
+      "primaryLocation": "零食櫃",
+      "backupLocation": "客廳茶几",
+      "uses": 2,
+      "description": "每份飽食度 +15；E03、E12、E22"
+    },
+    {
+      "id": 10,
+      "name": "水壺",
+      "slots": 1,
+      "primaryLocation": "餐桌",
+      "backupLocation": "廚房水槽旁",
+      "uses": 3,
+      "description": "每口精神值 +8；E02、E12、E14、E20"
+    },
+    {
+      "id": 11,
+      "name": "提神飲料",
+      "slots": 1,
+      "primaryLocation": "冰箱",
+      "backupLocation": "零食櫃",
+      "uses": 1,
+      "description": "精神值 +30；30% 下一節尿急，精神值 −5；E02、E20"
+    },
+    {
+      "id": 12,
+      "name": "便當",
+      "slots": 2,
+      "primaryLocation": "冰箱",
+      "backupLocation": "餐桌",
+      "uses": 1,
+      "description": "午餐飽食度 +40"
+    },
+    {
+      "id": 13,
+      "name": "衛生紙",
+      "slots": 1,
+      "primaryLocation": "浴室置物架",
+      "backupLocation": "爸媽房梳妝台",
+      "uses": 3,
+      "description": "E07、E08、E15、E17"
+    },
+    {
+      "id": 14,
+      "name": "雨傘",
+      "slots": 2,
+      "primaryLocation": "玄關傘桶",
+      "backupLocation": "前陽台",
+      "uses": -1,
+      "description": "E13"
+    },
+    {
+      "id": 15,
+      "name": "學校外套",
+      "slots": 2,
+      "primaryLocation": "我的衣櫃",
+      "backupLocation": "沙發床",
+      "uses": -1,
+      "description": "E07、E13"
+    },
+    {
+      "id": 16,
+      "name": "口罩",
+      "slots": 1,
+      "primaryLocation": "玄關鞋櫃",
+      "backupLocation": "浴室置物架",
+      "uses": -1,
+      "description": "打掃時間、E15、E21"
+    },
+    {
+      "id": 17,
+      "name": "聯絡簿（媽媽簽好了）",
+      "slots": 1,
+      "primaryLocation": "餐桌",
+      "backupLocation": "我的書桌",
+      "uses": -1,
+      "description": "早自習"
+    },
+    {
+      "id": 18,
+      "name": "零錢包",
+      "slots": 1,
+      "primaryLocation": "電視櫃",
+      "backupLocation": "玄關鞋櫃",
+      "uses": 1,
+      "description": "午餐買麵包，飽食度 +25"
+    },
+    {
+      "id": 19,
+      "name": "小組報告海報",
+      "slots": 3,
+      "primaryLocation": "書房書櫃旁",
+      "backupLocation": "客廳沙發後",
+      "uses": -1,
+      "description": "E09"
+    }
+  ]
+}
